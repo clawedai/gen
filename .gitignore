@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+node_modules/
+war-room/node_modules/
+.pytest_cache/
+*.egg-info/
+dist/
+build/
