@@ -1,0 +1,19 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/api/deals/route": "app/api/deals/route.js",
+  "/api/icp-stats/route": "app/api/icp-stats/route.js",
+  "/page": "app/page.js",
+  "/login/page": "app/login/page.js",
+  "/(war-room)/contacts/page": "app/(war-room)/contacts/page.js",
+  "/(war-room)/campaigns/page": "app/(war-room)/campaigns/page.js",
+  "/(war-room)/icp-config/page": "app/(war-room)/icp-config/page.js",
+  "/(war-room)/icp-reports/page": "app/(war-room)/icp-reports/page.js",
+  "/(war-room)/leads/page": "app/(war-room)/leads/page.js",
+  "/(war-room)/integration/page": "app/(war-room)/integration/page.js",
+  "/(war-room)/settings/page": "app/(war-room)/settings/page.js",
+  "/(war-room)/tasks/page": "app/(war-room)/tasks/page.js",
+  "/(war-room)/rival-ops/page": "app/(war-room)/rival-ops/page.js",
+  "/(war-room)/sequences/page": "app/(war-room)/sequences/page.js",
+  "/(war-room)/unprocessed/page": "app/(war-room)/unprocessed/page.js",
+  "/(war-room)/scripts/page": "app/(war-room)/scripts/page.js"
+}

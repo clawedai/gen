@@ -1,0 +1,57 @@
+============================================================
+WAR ROOM VQUIL E2E TEST
+============================================================
+
+=== STEP 1: LOGIN ===
+  [SCREENSHOT] D:/PEAK/war-room/test_vquil_screenshots/01_login.png
+  Vision: [screenshot taken — vision skipped]
+  On: http://localhost:3000/icp-reports
+
+=== STEP 2: SIDEBAR ===
+  [SCREENSHOT] D:/PEAK/war-room/test_vquil_screenshots/02_sidebar.png
+  [SCREENSHOT] D:/PEAK/war-room/test_vquil_screenshots/02_sidebar_vision.png
+  Vision: [screenshot taken — vision skipped]
+  [OK] 'Leads' nav link found
+  Bell/notification buttons: 1
+
+=== STEP 3: PIPELINE PAGE ===
+  [SCREENSHOT] D:/PEAK/war-room/test_vquil_screenshots/03_pipeline.png
+  [SCREENSHOT] D:/PEAK/war-room/test_vquil_screenshots/03_pipeline_vision.png
+  Vision: [screenshot taken — vision skipped]
+  Stage tabs found: New, Opened, Replied, Qualified, Opportunity, Booked, All
+  Deal rows: 8
+
+=== STEP 4: STAGE SELECTOR ===
+  Stage buttons in tbody: 8
+  [SCREENSHOT] D:/PEAK/war-room/test_vquil_screenshots/04_stage_dropdown.png
+  Stage dropdown clicked
+
+=== STEP 5: LEADS PAGE ===
+  [SCREENSHOT] D:/PEAK/war-room/test_vquil_screenshots/05_leads.png
+  Lead rows: 6
+  Email buttons: 6
+
+=== STEP 6: EMAIL COMPOSER ===
+  'Email' buttons on page: 6
+  First Email button visible: True
+  Click result: clicked
+  Modal: True | subject:True textarea:True send:True intel:True
+  Subject filled
+  Body filled
+  [SCREENSHOT] D:/PEAK/war-room/test_vquil_screenshots/06_composer.png
+
+=== STEP 7: NOTIFICATION BELL ===
+  Bell button (aria-label=Notifications): 1
+  Bell visible: True
+  Bell clicked
+  [SCREENSHOT] D:/PEAK/war-room/test_vquil_screenshots/07_notifications.png
+  [SCREENSHOT] D:/PEAK/war-room/test_vquil_screenshots/07_notifications_vision.png
+  Vision: [screenshot taken — vision skipped]
+  'Notifications' text nodes found: 3
+  'No notifications yet' found: 1
+
+============================================================
+E2E TEST COMPLETE
+Screenshots saved to: D:/PEAK/war-room/test_vquil_screenshots
+Log saved to: D:/PEAK/war-room/test_vquil_log.txt
+============================================================
